@@ -85,13 +85,13 @@ const About = () => {
                   <strong className='text-lg'>Cultural Connections:</strong> Highlight shared traditions and interwoven histories across the Niger Delta region.
                 </p>
               </div>
-  
+
               </div>
           </div>
 
           <div className='lg:p-10 border-t p-6'>
               <h1 className='BfrikaRegular text-4xl '>Future Plans</h1>
-           
+
               <div className=' p-6'>
                 <p className='DMSans-Regular text-base py-1'>
                   <strong className='text-lg'>Exhibitions:</strong> Organize traveling exhibitions to share the archive with global audiences.
@@ -103,6 +103,25 @@ const About = () => {
                   <strong className='text-lg'>Collaborations:</strong> Partner with designers, artists, and cultural practitioners to integrate traditional wrappers into modern creative works.
                 </p>
               </div>
+          </div>
+
+          <div className='lg:p-10 border-t p-6'>
+              <h1 className='BfrikaRegular text-4xl '>The Team</h1>
+
+            <div className='lg:flex justify-between'>
+              <div className='lg:w-2/4 p-6'>
+                <h2 className='BfrikaRegular text-xl py-4'>Daniel Eche</h2>
+                <p className='DMSans-Regular text-base py-1'>
+                  <strong className='text-lg'>Co-founder:</strong> Research, design and development of the archive.
+                </p>
+              </div>
+              <div className='lg:w-2/4 p-6'>
+                <h2 className='BfrikaRegular text-xl py-4'>Aleruchi Kinika</h2>
+                <p className='DMSans-Regular text-base py-1'>
+                  <strong className='text-lg'>Co-founder:</strong> Photography and research
+                </p>
+              </div>
+            </div>
           </div>
 
         </div>
