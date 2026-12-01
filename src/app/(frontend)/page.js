@@ -18,7 +18,7 @@ const Home = async ({ params, searchParams }) => {
     config: configPromise,
   });
 
-  
+
   // Get the most recent 6 archives
   const archivesCollection = await payload.find({
     collection: "archives",
@@ -33,21 +33,21 @@ const Home = async ({ params, searchParams }) => {
     collection: "archives",
   });
 
-  const archivesmap = archivesCollectionMap.docs; 
+  const archivesmap = archivesCollectionMap.docs;
 
   const seriesCollection = await payload.find({
     collection: "series",
     limit: 6,
   });
 
-  const series = seriesCollection.docs; 
+  const series = seriesCollection.docs;
 
   const interviewsCollection = await payload.find({
     collection: "interviews",
     limit: 3,
   });
 
-  const interviews = interviewsCollection.docs; 
+  const interviews = interviewsCollection.docs;
 
   return (
     <>
@@ -84,16 +84,25 @@ const Home = async ({ params, searchParams }) => {
         <div className="slider-container">
           <div className="slider-content">
             <h1 className="BfrikaRegular slider-text  dynamic-text">
-              THE WRAPPERS OF RIVERS. 
+              THE WRAPPERS OF RIVERS.
             </h1>
           </div>
         </div>
-        
+
         <div className='bg-seaD border-t border-black flex justify-between'>
           <div className='lg:flex justify-between lg:w-3/4 w-[60rem]'>
             <div className=' lg:p-10 p-6 lg:w-2/4'>
               <h1 className='BfrikaRegular text-4xl py-6'>The Essense</h1>
               <p className='DMSans-Regular text-base'>Rivers State is a land of various traditions, cultures and languages. With 23 local governments and at least 28 indigenous languages, it is no denying that it can be an array of colors, traditions and people. But one thing for sure is the importance wrappers play in the society. The wrappers of rivers project brings to light all the colorful ways the indigenes of rivers state explore their identity and culture. These wrappers are more than just a means of beauty but a symbol of identity.</p>
+
+              <h1 className='BfrikaRegular text-4xl pt-10 pb-6'>The Team</h1>
+              <p className='DMSans-Regular text-base py-1'><strong className='text-lg'>Daniel Eche :</strong> Co-founder. Research, design and development.</p>
+              <p className='DMSans-Regular text-base py-1'><strong className='text-lg'>Aleruchi Kinika :</strong> Co-founder. Photography and research.</p>
+
+              <Link href="/about" className="link-content inline-flex items-end mt-8 py-3">
+                <p className="link-text Oswald-Bold text-black text-base flex items-end">More about the project</p>
+                <Image src={Arroww} alt="arrow" className="link-image mx-4" width={30} height={30} />
+              </Link>
             </div>
             <div className=' lg:p-10 p-6 lg:w-2/4'>
               <h1 className='BfrikaRegular text-4xl py-6'>The Goal</h1>
@@ -103,7 +112,7 @@ const Home = async ({ params, searchParams }) => {
               <p className='DMSans-Regular text-base py-1'> <strong  className='text-lg'> Inspiration for New Work :</strong> Provide an extensive resource of cultural data for artists, creatives, designers, researchers, and others to explore and use as a foundation for new works.</p>
             </div>
           </div>
-        
+
           <Image src={Rect} alt="wrap" height={350} width={150} className='lg:pl-10 object-cover' />
         </div>
       </div>
