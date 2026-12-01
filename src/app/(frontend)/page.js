@@ -13,6 +13,9 @@ import Archive from './components/archive';
 import Interview from './components/interview';
 import Series from './components/series';
 
+// Rebuild the home page at most every 60 seconds, so new wrappers appear on the live site without a redeploy
+export const revalidate = 60;
+
 const Home = async ({ params, searchParams }) => {
   const payload = await getPayloadHMR({
     config: configPromise,
@@ -29,8 +32,10 @@ const Home = async ({ params, searchParams }) => {
 
   const archives = archivesCollection.docs;
 
+  // Get ALL archives for the map (Payload returns only 10 by default)
   const archivesCollectionMap = await payload.find({
     collection: "archives",
+    pagination: false,
   });
 
   const archivesmap = archivesCollectionMap.docs;
